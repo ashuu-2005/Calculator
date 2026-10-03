@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8"> <!-- yeh isliye use kiya hai taki encoding issue na kre-->
+    <!-- Character Encoding: This meta tag tells the browser to use UTF-8 encoding, 
+        which supports a wide range of characters including emojis. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- yeh mobile ki responsiveness ke liye kam ata hai yeh fix 
+        krta hai device ke width ke according ki mobile pr accha dikhe mobile 
+        or computer per bhi accha dikhe -->
+
+    <title>Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="calculator">
+
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <button id="scientificBtn">ƒx</button>
+        </div>
+
+        <!-- Display -->
+        <div class="display">
+            <div id="calculation"></div>
+            <input type="text" id="display" readonly>
+        </div>
+
+
+        <!-- Scientific Buttons -->
+        <div class="scientific-buttons" id="scientificButtons">
+
+            <button>sin</button>
+            <button>cos</button>
+            <button>tan</button>
+            <button>rad</button>
+            <button>deg</button>
+
+            <button>log</button>
+            <button>ln</button>
+            <button>(</button>
+            <button>)</button>
+            <button>inv</button>
+
+            <button>!</button>
+            <button>AC</button>
+            <button>%</button>
+            <button>⌫</button>
+            <button>÷</button>
+
+            <button>^</button>
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button>×</button>
+
+            <button>√</button>
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button>−</button>
+
+            <button>π</button>
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button>+</button>
+
+            <button>e</button>
+            <button>00</button>
+            <button>0</button>
+            <button>.</button>
+            <button>=</button>
+
+        </div>
+
+
+        <!-- Normal Calculator Buttons -->
+        <div class="buttons" id="normalButtons">
+
+            <button>AC</button>
+            <button>%</button>
+            <button>⌫</button>
+            <button>÷</button>
+
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button>×</button>
+
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button>−</button>
+
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button>+</button>
+
+            <button>00</button>
+            <button>0</button>
+            <button>.</button>
+            <button>=</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

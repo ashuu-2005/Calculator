@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    width: 360px;
+    background-color: #000;
+    padding: 15px;
+}
+
+/* Top button */
+.top-bar {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 10px;
+}
+
+.top-bar button {
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Display */
+.display {
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 10px;
+}
+
+#calculation {
+    color: #888;
+    font-size: 20px;
+    min-height: 30px;
+}
+
+#display {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 45px;
+    text-align: right;
+}
+
+/* Buttons */
+.buttons,
+.scientific-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* Scientific section */
+.scientific-buttons {
+    grid-template-columns: repeat(5, 1fr);
+    margin-bottom: 12px;
+}
+
+.scientific-buttons button {
+    width: 58px;
+    height: 58px;
+    font-size: 17px;
+}
+
+/* Normal buttons */
+.buttons button {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: none;
+    background-color: #222;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.scientific-buttons button {
+    border-radius: 50%;
+    border: none;
+    background-color: #222;
+    color: white;
+    cursor: pointer;
+}
+
+.buttons button:hover,
+.scientific-buttons button:hover {
+    background-color: #333;
+}
+
+/* Equal button */
+button.equal {
+    background-color: #e8752b;
+}
+
+/* Hide scientific calculator initially */
+.scientific-buttons {
+    display: none;
+}
